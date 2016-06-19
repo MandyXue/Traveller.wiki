@@ -47,6 +47,7 @@
 |500开头|schedule部分|
 |501|destination不能为空|
 |502|scheduleDate不能为空|
+|503|schedule不存在|
 |999|未知错误|
 
 ##杂项
