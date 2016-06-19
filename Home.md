@@ -50,6 +50,13 @@
 |503|schedule不存在|
 |700开头|day_detail部分|
 |701|plan id不能为空|
+|702|plan id不存在|
+|703|获取失败|
+|704|post id不能为空|
+|705|post id不存在|
+|706|dayDetail id不能为空|
+|707|dayDetail id不存在|
+|708|删除失败|
 |999|未知错误|
 
 ##杂项
