@@ -47,6 +47,8 @@
 |500开头|schedule部分|
 |501|destination不能为空|
 |502|scheduleDate不能为空|
+|700开头|day_detail部分|
+|701|plan id不能为空|
 |999|未知错误|
 
 ##杂项
