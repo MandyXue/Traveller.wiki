@@ -44,6 +44,9 @@
 |407|用户id不存在|
 |408|参数不能有空值|
 |409|comment id不存在|
+|500开头|schedule部分|
+|501|destination不能为空|
+|502|scheduleDate不能为空|
 |999|未知错误|
 
 ##杂项
